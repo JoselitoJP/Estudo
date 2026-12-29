@@ -1,0 +1,145 @@
+/* CONFIGURAÇÃO GERAIS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #080d1a;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* CONTAINER */
+.container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* CARTÃO DO JOGO */
+.game-card{
+    background: #111b30;
+    border: 1px solid #263a5c;
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+
+    box-shadow: 0 10px 40px #00000050;
+}
+
+/* ÍCONE */
+.game-icon{
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+/* TÍTULO */
+h1{
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.description{
+    color: #aab8d0;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* TENTATIVAS */
+.game-info{
+    background: #1b2a45;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+
+    display: flex;
+    justify-content: space-between;
+}
+.game-info strong{
+    color: #3985ff;
+    font-size: 20px;
+}
+
+/* CAMPO DE ENTRADA */
+label{
+    display: block;
+    text-align: left;
+    margin-bottom: 10px;
+}
+input{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #344969;
+    background: #080d1a;
+    color: white;
+    border-radius: 8px;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+input:focus{
+    outline: 2px solid #3985ff;
+}
+
+/* BOTÕES */
+button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #3985ff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover{
+    background: #1765df;
+    transform: translateY(-2px);
+}
+button:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* MENSAGENS */
+.mensagem{
+    margin-top: 22px;
+    color: #aab8d0;
+    line-height: 1.5;
+    min-height: 45px;
+}
+.btn-reiniciar{
+    background: #1b2a45;
+    border: 1px solid #3985ff;
+    margin-top: 10px;
+}
+[hidden]{
+    display: none !important;
+}
+
+/* RODAPÉ */
+.footer{
+    color: #68758c;
+    margin-top: 25px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* CELULARES */
+@media (max-width: 480px){
+    .game-card{
+        padding: 25px;
+    }
+    h1{
+        font-size: 24px;
+    }
+}
