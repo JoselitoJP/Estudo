@@ -1,4 +1,3 @@
-
 const formulario = document.getElementById('meuFormulario');
 const mensagemSucesso = document.getElementById('mensagemSucesso');
 
