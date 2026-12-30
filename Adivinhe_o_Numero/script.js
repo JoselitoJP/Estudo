@@ -1,5 +1,6 @@
 // NÚMERO SECRETO
 let numeroSecreto = Math.floor(Math.random() * 100) + 1;
+console.log(numeroSecreto); 
 
 // CONTADOR DE TENTATIVAS
 let tentativas = 0;
@@ -63,7 +64,7 @@ function reiniciarJogo(){
 }
 
 // EVENTOS DE BOTÕES
-botaoVerificar.addEventListener("click", varificarPalpite);
+botaoVerificar.addEventListener("click", verificarPalpite);
 botaoReiniciar.addEventListener("click", reiniciarJogo);
 
 // PERMITIR JOGAR PRESSIONANDO ENTER
